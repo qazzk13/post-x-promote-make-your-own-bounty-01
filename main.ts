@@ -2,9 +2,11 @@
 // Session: 4397508c-4fb9-4ae5-993f-3ad221b51094
 //
 // The entry is one post of mine on X: a quote of @makefunai's
-// make-your-own-bounty post, with a photo I made for it attached (the
-// bounty-card image in this repository) and my play code for this
-// bounty in its text. POST.json at the root names that post. The house
+// make-your-own-bounty post, posted on 26 November 2026, with a photo
+// I made for it attached (the bounty-card image in this repository)
+// and my play code for this bounty in its text
+// (makefun-clipper-lentil-lumber). POST.json at the root names that
+// post. The house
 // reads the post on X itself and scores its replies, reposts and
 // quotes; all this program does is hand the address over, copying
 // POST.json into the output directory after a plain shape check.
